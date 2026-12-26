@@ -1,0 +1,19 @@
+{
+  "name": "hypepaper-siyuan",
+  "author": "HypePaper",
+  "url": "https://github.com/ca1773130n/hypepaper-siyuan",
+  "version": "1.0.0",
+  "minAppVersion": "3.8.5",
+  "backends": ["all"],
+  "frontends": ["all"],
+  "disabledInPublish": true,
+  "displayName": { "default": "HypePaper", "zh-CN": "HypePaper 论文笔记" },
+  "description": {
+    "default": "Turn an arXiv link into a document with the paper's summary, key ideas and code.",
+    "zh-CN": "粘贴 arXiv 链接，生成包含摘要、核心思路和代码链接的论文笔记。"
+  },
+  "readme": { "default": "README.md", "zh-CN": "README.zh-CN.md" },
+  "icon": "icon.png",
+  "preview": "preview.png",
+  "keywords": ["arxiv", "paper", "论文", "学术", "文献"]
+}
