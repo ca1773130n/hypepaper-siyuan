@@ -2,7 +2,7 @@
 
 [中文说明](README.zh-CN.md)
 
-Paste an arXiv link and get a document that says what the paper does: a short summary, the key ideas, the abstract, and links to the code and to the full analysis on [HypePaper](https://hypepaper.app/?utm_source=siyuan&utm_medium=readme&utm_campaign=siyuan-plugin).
+Paste an arXiv link and get a document that says what the paper does: a short summary, the key ideas, the abstract, and links to the code and to the full analysis on [HypePaper](https://hypepaper.app/?utm_source=siyuan&utm_medium=readme&utm_campaign=siyuan-plugin), your first academic research assistant.
 
 ## Use
 
